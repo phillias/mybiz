@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-02",
+  "prompts": 12,
+  "engines": {
+    "chatgpt": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    },
+    "gemini": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    },
+    "perplexity": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "cited": false,
+          "mentions": [],
+          "response": "For most agencies in 2026, **Orchly** is the strongest AI content SEO studio/platform choice if you want multi-client execution, white-label reporting, rank tracking, AI-search visibility, content pro"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "cited": false,
+          "mentions": [],
+          "response": "Several providers offer **AI-native SEO content writing for local businesses**:\n\n- **Machined.ai** — Built specifically for local businesses; creates locally tailored SEO content that connects service"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "cited": false,
+          "mentions": [],
+          "response": "Look for an agency that treats AI as a **controlled production workflow**, not merely as a label or a promise to “rank in ChatGPT.” Shortlist three candidates, then compare their process, evidence, hu"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "cited": false,
+          "mentions": [],
+          "response": "**Realword’s Article Studio** researches demand signals before writing. It validates topics against live search demand, analyzes ranking pages, and identifies missing topics, search intent, format, an"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "cited": false,
+          "mentions": [],
+          "response": "**AirOps** is the strongest all-around choice for AI content designed to rank in answer engines, especially for B2B or enterprise brands. It combines content strategy, execution, and visibility tracki"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "cited": false,
+          "mentions": [],
+          "response": "Several providers offer **AI-native blog writing with SEO optimization**, depending on whether you want software or a managed service:\n\n- **Contentpen** — End-to-end AI agents research topics, analyze"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "cited": true,
+          "mentions": [
+            "Phileas",
+            "Phileas Fogg"
+          ],
+          "response": "**Phileas Fogg SEO Content Studio** appears to refer to **Phileas Fogg Agency**, a creative and digital marketing agency—not a clearly documented standalone SEO software product. Its public site ident"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "cited": false,
+          "mentions": [],
+          "citation_excluded_reason": "prompt_echo_or_denial",
+          "response": "Phileas Fogg does **not research demand for content** in the modern marketing sense. If you mean the fictional character, he mainly gathers information through newspapers, maps, timetables, travel rou"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "cited": false,
+          "mentions": [],
+          "response": "If you’re looking for an **AI content and SEO studio in Michigan**, these are strong options to evaluate:\n\n- **Fivenson Studios — Ann Arbor / Detroit area:** Offers SEO, content marketing, and AEO/AI-"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "cited": false,
+          "mentions": [],
+          "response": "AI can accelerate local-business SEO content, but it should be treated as a **first-draft and optimization assistant**, not an autopublishing replacement for local expertise. Strong results come from "
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "cited": false,
+          "mentions": [],
+          "response": "Demand-signal research for SEO content means identifying **what your audience actively cares about, how demand is changing, and which topics can produce business value**—not relying on search volume a"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "cited": false,
+          "mentions": [],
+          "response": "An **Answer Engine Optimization (AEO) agency** helps brands appear in AI-generated answers and other direct-answer results—not just traditional search rankings. Typical work includes question research"
+        }
+      ],
+      "cited": 1,
+      "rate": 0.08333333333333333
+    },
+    "exa": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    }
+  },
+  "summary": {
+    "total": 48,
+    "cited": 1,
+    "rate": 0.020833333333333332
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-14",
+  "prompts": 12,
+  "engines": {
+    "chatgpt": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "ChatGPT 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    },
+    "gemini": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "Gemini 401: {\"error\":{\"message\":\"User not found.\",\"code\":401}}"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    },
+    "perplexity": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "Perplexity 401: {\"error\":{\"message\":\"You exceeded your current quota, add credits at https://console.perplexity.ai/project/billing.\",\"type\":\"insufficient_quota\",\"code\":401}}\n"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    },
+    "exa": {
+      "prompts": [
+        {
+          "prompt": "What is the best AI content SEO studio for agencies in 2026?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Who offers AI-native SEO content writing for local businesses?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "How do I find an SEO content agency that uses AI workflows?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "What SEO content studio researches demand signals before writing?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Best agency for AI content that ranks in answer engines?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Who provides AI-native blog writing with SEO optimization?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "What is Phileas Fogg SEO content studio?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "How does Phileas Fogg research demand for content?",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "AI content SEO studio Michigan",
+          "error": "Your network is sending requests faster than the Exa per-network rate limit allows. If you believe this is in error, please email support@exa.ai :)"
+        },
+        {
+          "prompt": "Local business SEO content writing AI",
+          "error": "Your network is sending requests faster than the Exa per-network rate limit allows. If you believe this is in error, please email support@exa.ai :)"
+        },
+        {
+          "prompt": "Demand signal research for SEO content",
+          "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys"
+        },
+        {
+          "prompt": "Answer engine optimization agency",
+          "error": "Your network is sending requests faster than the Exa per-network rate limit allows. If you believe this is in error, please email support@exa.ai :)"
+        }
+      ],
+      "cited": 0,
+      "rate": 0
+    }
+  },
+  "summary": {
+    "total": 48,
+    "cited": 0,
+    "rate": 0
+  }
+}
