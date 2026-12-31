@@ -1,0 +1,77 @@
+# mybiz self-hosted Convex backend — captured from the selfhost stack (2026-12-31).
+#
+# Services: convex (backend, SQLite in volume) + convex-dashboard.
+# Secrets come from BWS project philliasfederal via the chezmoi template
+# render (docker-compose.env rendered by `chezmoi execute-template`), never
+# committed here.
+#
+# Routing: GoDoxy auto-discovers these containers through its docker
+# provider; the proxy.* labels below pin the alias + published port for
+# convex.phillias.cc (API), convex-http.phillias.cc (http actions /
+# webhooks), and convex-admin.phillias.cc (dashboard).
+#
+# Admin key: after first start run
+#   docker compose exec convex ./generate_admin_key.sh
+# and wire the returned `instance-name|hex` pair into the app's
+# CONVEX_SELF_HOSTED_ADMIN_KEY.
+
+services:
+  convex:
+    image: ghcr.io/get-convex/convex-backend:latest
+    container_name: convex-backend
+    restart: unless-stopped
+    stop_grace_period: 10s
+    stop_signal: SIGINT
+    ports:
+      - "127.0.0.1:33210:3210"
+      - "127.0.0.1:33211:3211"
+    env_file:
+      - ./docker-compose.env
+    environment:
+      INSTANCE_NAME: ${CONVEX_INSTANCE_NAME}
+      INSTANCE_SECRET: ${CONVEX_INSTANCE_SECRET}
+      CONVEX_CLOUD_ORIGIN: ${CONVEX_CLOUD_ORIGIN:-http://127.0.0.1:33210}
+      CONVEX_SITE_ORIGIN: ${CONVEX_SITE_ORIGIN:-http://127.0.0.1:33211}
+      DO_NOT_REQUIRE_SSL: "1"
+      DISABLE_BEACON: "1"
+      DISABLE_METRICS_ENDPOINT: "true"
+      DOCUMENT_RETENTION_DELAY: ${CONVEX_DOCUMENT_RETENTION_DELAY:-172800}
+      RUST_LOG: ${CONVEX_RUST_LOG:-info}
+    labels:
+      proxy.convex.alias: convex
+      proxy.convex.port: "33210"
+      proxy.convex-http.alias: convex-http
+      proxy.convex-http.port: "33211"
+    volumes:
+      - convex-data:/convex/data
+    mem_limit: 1g
+    memswap_limit: 1g
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3210/version"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  convex-dashboard:
+    image: ghcr.io/get-convex/convex-dashboard:latest
+    container_name: convex-dashboard
+    restart: unless-stopped
+    stop_grace_period: 10s
+    stop_signal: SIGINT
+    ports:
+      - "127.0.0.1:36791:6791"
+    environment:
+      NEXT_PUBLIC_DEPLOYMENT_URL: ${CONVEX_CLOUD_ORIGIN:-http://127.0.0.1:33210}
+    labels:
+      proxy.convex-admin.alias: convex-admin
+      proxy.convex-admin.port: "36791"
+    depends_on:
+      convex:
+        condition: service_healthy
+    mem_limit: 512m
+    memswap_limit: 512m
+
+volumes:
+  convex-data:
+    name: mybiz_convex-data
