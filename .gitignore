@@ -53,3 +53,6 @@ content/prospects/*.json
 
 # generated telemetry command files (opencode-telemetry plugin rewrites these per-project)
 .opencode/commands/telemetry-*.md
+
+# rendered convex compose env (BWS philliasfederal secrets — never commit)
+docker-compose.env
